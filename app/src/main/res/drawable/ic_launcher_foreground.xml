@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Adaptive safe zone: all geometry stays strictly within 24..84 (center 60x60 inside 66dp circle) -->
+    <!-- Zero-crossing baseline -->
+    <path
+        android:strokeColor="#262C3B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M24,54 L84,54" />
+    <!-- Cyan precision waveform bars (left & right of cut) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M26,48 h3.6 v12 h-3.6 z
+                          M32.4,42 h3.6 v24 h-3.6 z
+                          M38.8,35 h3.6 v38 h-3.6 z
+                          M45.2,44 h3.6 v20 h-3.6 z
+                          M59.2,40 h3.6 v28 h-3.6 z
+                          M65.6,33 h3.6 v42 h-3.6 z
+                          M72.0,41 h3.6 v26 h-3.6 z
+                          M78.4,47 h3.6 v14 h-3.6 z" />
+    <!-- Cut gap halo -->
+    <path
+        android:strokeColor="#0A0B0E"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"
+        android:pathData="M58.5,31 L49.5,77" />
+    <!-- Amber surgical cut blade -->
+    <path
+        android:strokeColor="#FFB300"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M58.5,31 L49.5,77" />
+    <!-- Zero-crossing anchor node -->
+    <path
+        android:fillColor="#0A0B0E"
+        android:strokeColor="#FFB300"
+        android:strokeWidth="1.8"
+        android:pathData="M54,51.2 A2.8,2.8 0 1,1 53.99,51.2 Z" />
+</vector>

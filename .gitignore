@@ -1,0 +1,25 @@
+# Build & Gradle caches
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# Rust build outputs & compiled native libraries
+rust-audio-core/target/
+**/target/
+app/src/main/jniLibs/
+
+# Signing secrets & distribution binaries
+.signing/
+*.jks
+*.keystore
+keystore.properties
+dist/
+*.apk
+*.aab
+
+# OS / Editor
+.DS_Store
+*.swp

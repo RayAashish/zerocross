@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/audio-core",
+    "crates/uniffi-bindgen",
+]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = "symbols"

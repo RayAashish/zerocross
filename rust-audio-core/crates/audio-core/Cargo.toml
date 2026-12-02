@@ -1,0 +1,29 @@
+[package]
+name = "audio-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "audio_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+anyhow = "1.0"
+crossbeam-channel = "0.5"
+flacenc = { version = "0.5", default-features = false, features = ["log"] }
+hound = "3.5"
+jni = "0.21"
+log = "0.4"
+memmap2 = "0.9"
+rayon = "1.10"
+rtrb = "0.3"
+rubato = "0.16"
+rustfft = "6.4"
+symphonia = { version = "0.5.5", features = ["all"] }
+thiserror = "2.0"
+tract-onnx = "0.21"
+uniffi = "0.29.5"
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.15"
+oboe = "0.6.1"
